@@ -22,4 +22,3 @@ jobs:
 
       - name: Check About Us file
         run: test -f about.txt && echo "About Us file exists"
-s
